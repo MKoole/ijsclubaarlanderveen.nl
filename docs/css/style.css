@@ -112,8 +112,8 @@ span#coc {
 }
 
 @media screen and (max-width: 739px) {
-    #splide {
-        max-width: 85vw!important;
+    #splide, .announcement-img {
+        max-width: 85vw !important;
     }
 }
 
